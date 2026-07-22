@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: fake-news-detection
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn fake_news_detection.wsgi:application"
